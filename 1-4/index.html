@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>할 일 목록</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page">
+  <main class="todo">
+    <header class="todo__header">
+      <h1 class="todo__title">할 일 목록</h1>
+    </header>
+
+    <form class="todo__form">
+      <label class="todo__label" for="todo-input">할 일</label>
+      <div class="todo__field">
+        <input class="todo__input" type="text" id="todo-input" name="todo" placeholder="할 일을 입력하세요" autocomplete="off" required>
+        <button class="todo__submit" type="submit">추가</button>
+      </div>
+    </form>
+
+    <div class="todo__toolbar">
+      <div class="filter" role="group" aria-label="할 일 필터">
+        <button class="filter__button filter__button--active" type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button class="filter__button" type="button" data-filter="active" aria-pressed="false">진행 중</button>
+        <button class="filter__button" type="button" data-filter="done" aria-pressed="false">완료</button>
+      </div>
+
+      <label class="switch">
+        <input class="switch__input" type="checkbox" role="switch">
+        <span class="switch__track" aria-hidden="true"></span>
+        <span class="switch__text">완료 항목 숨기기</span>
+      </label>
+    </div>
+
+    <ul class="todo__list">
+      <li class="item">
+        <label class="item__label">
+          <input class="item__checkbox" type="checkbox">
+          <span class="item__text">장보기</span>
+        </label>
+        <button class="item__delete" type="button" aria-label="장보기 삭제">삭제</button>
+      </li>
+      <li class="item">
+        <label class="item__label">
+          <input class="item__checkbox" type="checkbox">
+          <span class="item__text">강의 4-2 녹화하기</span>
+        </label>
+        <button class="item__delete" type="button" aria-label="강의 4-2 녹화하기 삭제">삭제</button>
+      </li>
+      <li class="item item--done">
+        <label class="item__label">
+          <input class="item__checkbox" type="checkbox" checked>
+          <span class="item__text">수강생 질문 답변</span>
+        </label>
+        <button class="item__delete" type="button" aria-label="수강생 질문 답변 삭제">삭제</button>
+      </li>
+      <li class="item">
+        <label class="item__label">
+          <input class="item__checkbox" type="checkbox">
+          <span class="item__text">운동 30분</span>
+        </label>
+        <button class="item__delete" type="button" aria-label="운동 30분 삭제">삭제</button>
+      </li>
+    </ul>
+
+    <p class="todo__count" aria-live="polite">남은 할 일 3개</p>
+  </main>
+
+  <template id="item-template">
+    <li class="item">
+      <label class="item__label">
+        <input class="item__checkbox" type="checkbox">
+        <span class="item__text"></span>
+      </label>
+      <button class="item__delete" type="button">삭제</button>
+    </li>
+  </template>
+</body>
+</html>

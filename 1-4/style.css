@@ -1,0 +1,287 @@
+:root {
+  --color-bg: #f2f2f2;
+  --color-surface: #fff;
+  --color-text: #222;
+  --color-muted: #666;
+  --color-border: #ddd;
+  --color-primary: #c2410c;
+  --color-accent: #f05a28;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ---------- 모바일 기본 ---------- */
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 1rem;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", sans-serif;
+  line-height: 1.5;
+}
+
+.todo {
+  width: 100%;
+  max-width: 35rem;
+  padding: 1.5rem 1.25rem;
+  border-radius: 1rem;
+  background: var(--color-surface);
+  box-shadow: 0 0.25rem 1.5rem rgb(0 0 0 / 0.06);
+}
+
+.todo__title {
+  color: var(--color-accent);
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.todo__form {
+  margin-top: 1.25rem;
+}
+
+.todo__label {
+  display: inline-block;
+  margin-bottom: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.todo__field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.todo__input {
+  flex: 1;
+  min-width: 0;
+  height: 3rem;
+  padding: 0 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+}
+
+.todo__input::placeholder {
+  color: #757575;
+}
+
+.todo__submit {
+  flex-shrink: 0;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+}
+
+.todo__submit:hover {
+  background: #a8380a;
+}
+
+.todo__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 1.5rem;
+}
+
+.todo__list {
+  margin-top: 1.5rem;
+  list-style: none;
+}
+
+.todo__count {
+  margin-top: 1.5rem;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+/* ---------- 필터 ---------- */
+.filter {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+  background: var(--color-bg);
+}
+
+.filter__button {
+  padding: 0.25rem 0.875rem;
+  border-radius: 0.375rem;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.filter__button--active {
+  background: var(--color-surface);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+/* ---------- 토글 스위치 ---------- */
+.switch {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+/* 화면에서만 숨기고 키보드·스크린 리더에는 남긴다 */
+.switch__input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.switch__track {
+  position: relative;
+  width: 2.25rem;
+  height: 1.25rem;
+  border-radius: 1rem;
+  background: #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.switch__track::after {
+  content: "";
+  position: absolute;
+  top: 0.125rem;
+  left: 0.125rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.2);
+  transition: transform 0.2s;
+}
+
+.switch__input:checked + .switch__track {
+  background: var(--color-accent);
+}
+
+.switch__input:checked + .switch__track::after {
+  transform: translateX(1rem);
+}
+
+.switch__input:focus-visible + .switch__track {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ---------- 할 일 항목 ---------- */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 4.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.item[hidden] {
+  display: none;
+}
+
+.item__label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  padding: 0.75rem 0;
+  cursor: pointer;
+}
+
+.item__checkbox {
+  appearance: none;
+  flex-shrink: 0;
+  width: 1.375rem;
+  height: 1.375rem;
+  border: 2px solid var(--color-border);
+  border-radius: 0.375rem;
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.item__checkbox:checked {
+  border-color: var(--color-accent);
+  background: var(--color-accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8.5l3.2 3L13 4.5'/%3E%3C/svg%3E") center / 1rem no-repeat;
+}
+
+.item__text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.item--done .item__text {
+  color: #757575;
+  text-decoration: line-through;
+}
+
+.item__delete {
+  flex-shrink: 0;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border-radius: 0.375rem;
+  color: var(--color-muted);
+  font-weight: 700;
+}
+
+.item__delete:hover {
+  color: var(--color-primary);
+}
+
+/* ---------- 태블릿 이상 ---------- */
+@media (min-width: 37.5rem) {
+  .page {
+    align-items: center;
+    padding: 2rem;
+  }
+
+  .todo {
+    padding: 2rem;
+  }
+
+  .todo__submit {
+    padding: 0 1.5rem;
+  }
+
+  .item__delete {
+    padding: 0 1.5rem;
+  }
+}
