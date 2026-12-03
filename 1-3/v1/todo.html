@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>할 일 목록</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f2f2f2;
+    --surface: #fff;
+    --text: #222;
+    --muted: #666;
+    --line: #e0e0e0;
+    --primary: #c2410c;
+    --accent: #f05a28;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+  }
+
+  button, input { font: inherit; color: inherit; }
+  button { border: 0; background: none; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 560px;
+    padding: 32px 32px 30px;
+    background: var(--surface);
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, .06);
+  }
+
+  h1 { font-size: 24px; line-height: 32px; }
+
+  /* 입력 영역 */
+  .add-label {
+    display: block;
+    margin: 20px 0 8px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+  }
+
+  .add-row { display: flex; align-items: center; gap: 8px; }
+
+  .add-input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 16px;
+  }
+
+  .add-input::placeholder { color: #757575; }
+
+  .add-button {
+    flex: none;
+    width: 78px;
+    height: 44px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .add-button:hover { background: #a8380a; }
+
+  /* 필터 영역 */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .filters {
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    background: var(--bg);
+    border-radius: 8px;
+  }
+
+  .filter {
+    height: 29px;
+    padding: 0 14px;
+    border-radius: 6px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .filter[aria-pressed="true"] {
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+  }
+
+  .switch {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .switch input {
+    appearance: none;
+    position: relative;
+    width: 36px;
+    height: 20px;
+    border-radius: 10px;
+    background: var(--line);
+    cursor: pointer;
+    transition: background .2s;
+  }
+
+  .switch input::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform .2s;
+  }
+
+  .switch input:checked { background: var(--accent); }
+  .switch input:checked::after { transform: translateX(16px); }
+
+  /* 목록 */
+  .list { margin-top: 23px; list-style: none; }
+
+  .item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 68px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .item[hidden] { display: none; }
+
+  .item label {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+  }
+
+  .check {
+    appearance: none;
+    flex: none;
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--line);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .check:checked {
+    border-color: var(--accent);
+    background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M5.5 11.5l3.5 3.5 7-7.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 22px no-repeat;
+  }
+
+  .text {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: 16px;
+  }
+
+  .check:checked + .text { color: #757575; text-decoration: line-through; }
+
+  .delete {
+    flex: none;
+    width: 78px;
+    height: 44px;
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .delete:hover { background: var(--bg); color: var(--primary); }
+
+  .count {
+    margin-top: 24px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  @media (max-width: 480px) {
+    .card { padding: 24px 20px; }
+    .delete { width: 56px; }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1>할 일 목록</h1>
+
+    <form id="add-form">
+      <label class="add-label" for="new-todo">할 일</label>
+      <div class="add-row">
+        <input class="add-input" id="new-todo" type="text" placeholder="할 일을 입력하세요" autocomplete="off">
+        <button class="add-button" type="submit">추가</button>
+      </div>
+    </form>
+
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="목록 필터">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button class="filter" type="button" data-filter="active" aria-pressed="false">진행 중</button>
+        <button class="filter" type="button" data-filter="done" aria-pressed="false">완료</button>
+      </div>
+      <label class="switch">
+        <input id="hide-done" type="checkbox" role="switch">
+        완료 항목 숨기기
+      </label>
+    </div>
+
+    <ul class="list" id="list">
+      <li class="item">
+        <label><input class="check" type="checkbox"><span class="text">장보기</span></label>
+        <button class="delete" type="button">삭제</button>
+      </li>
+      <li class="item">
+        <label><input class="check" type="checkbox"><span class="text">강의 4-2 녹화하기</span></label>
+        <button class="delete" type="button">삭제</button>
+      </li>
+      <li class="item">
+        <label><input class="check" type="checkbox" checked><span class="text">수강생 질문 답변</span></label>
+        <button class="delete" type="button">삭제</button>
+      </li>
+      <li class="item">
+        <label><input class="check" type="checkbox"><span class="text">운동 30분</span></label>
+        <button class="delete" type="button">삭제</button>
+      </li>
+    </ul>
+
+    <p class="count" id="count" aria-live="polite">남은 할 일 3개</p>
+  </main>
+
+  <template id="item-template">
+    <li class="item">
+      <label><input class="check" type="checkbox"><span class="text"></span></label>
+      <button class="delete" type="button">삭제</button>
+    </li>
+  </template>
+
+  <script>
+    const form = document.getElementById("add-form");
+    const input = document.getElementById("new-todo");
+    const list = document.getElementById("list");
+    const count = document.getElementById("count");
+    const hideDone = document.getElementById("hide-done");
+    const filters = document.querySelectorAll(".filter");
+    const template = document.getElementById("item-template");
+    let filter = "all";
+
+    // 필터·토글 상태를 목록에 반영하고 남은 개수를 갱신
+    function render() {
+      let remaining = 0;
+      for (const item of list.children) {
+        const done = item.querySelector(".check").checked;
+        if (!done) remaining++;
+        item.hidden =
+          (filter === "active" && done) ||
+          (filter === "done" && !done) ||
+          (hideDone.checked && done);
+      }
+      count.textContent = `남은 할 일 ${remaining}개`;
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const value = input.value.trim();
+      if (!value) return input.focus();
+      const item = template.content.firstElementChild.cloneNode(true);
+      item.querySelector(".text").textContent = value;
+      list.append(item);
+      input.value = "";
+      input.focus();
+      render();
+    });
+
+    list.addEventListener("change", render);
+
+    list.addEventListener("click", (e) => {
+      const button = e.target.closest(".delete");
+      if (!button) return;
+      button.closest(".item").remove();
+      render();
+    });
+
+    filters.forEach((button) => {
+      button.addEventListener("click", () => {
+        filter = button.dataset.filter;
+        filters.forEach((b) => b.setAttribute("aria-pressed", b === button));
+        render();
+      });
+    });
+
+    hideDone.addEventListener("change", render);
+
+    render();
+  </script>
+</body>
+</html>
