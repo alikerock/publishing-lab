@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>할 일 목록</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="todo-page">
+  <main class="todo">
+    <h1 class="todo__title">할 일 목록</h1>
+    <div class="todo__toolbar">
+      <div class="todo__filter" role="group" aria-label="할 일 필터">
+        <button type="button" class="todo__filter-btn" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" class="todo__filter-btn" data-filter="active" aria-pressed="false">진행 중</button>
+        <button type="button" class="todo__filter-btn" data-filter="done" aria-pressed="false">완료</button>
+      </div>
+    </div>
+    <form class="todo__form">
+      <label class="todo__label" for="todo-input">할 일</label>
+      <div class="todo__field">
+        <input class="todo__input" id="todo-input" type="text" placeholder="할 일을 입력하세요" autocomplete="off">
+        <button type="submit" class="btn btn--primary">추가</button>
+      </div>
+    </form>
+    <ul class="todo__list" aria-label="할 일"></ul>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>
