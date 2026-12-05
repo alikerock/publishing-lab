@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Todo</title>
+<style>
+body { font-family: sans-serif; background: #f2f2f2; }
+.wrap { width: 500px; margin: 80px auto; padding: 32px; background: #fff; border-radius: 16px; }
+.title { font-size: 24px; font-weight: bold; margin-bottom: 24px; }
+.row { display: flex; gap: 8px; }
+.inp { flex: 1; padding: 12px 16px; border: 1px solid #ddd; border-radius: 8px; outline: none; }
+.add { padding: 12px 24px; color: #fff; background: #f15a2b; border-radius: 8px; cursor: pointer; }
+.inp.error { border-color: #e53935; }
+.item { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #eee; }
+.check { width: 20px; height: 20px; border: 2px solid #ddd; border-radius: 6px; cursor: pointer; }
+.item.done .check { background: #f15a2b; border-color: #f15a2b; }
+.item .txt { flex: 1; }
+.item.done .txt { color: #bbb; text-decoration: line-through; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="title">할 일 목록</div>
+  <div class="row">
+    <input class="inp" placeholder="할 일을 입력하세요">
+    <div class="add" onclick="addTodo()">추가</div>
+  </div>
+  <div class="list"></div>
+</div>
+<script>
+var todos = [
+  { text: '장보기', done: false },
+  { text: '강의 4-2 녹화하기', done: false },
+  { text: '수강생 질문 답변', done: true },
+  { text: '운동 30분', done: false }
+];
+
+function draw() {
+  var html = '';
+  todos.forEach(function (t, i) {
+    html += '<div class="item ' + (t.done ? 'done' : '') + '">' +
+      '<span class="check" onclick="toggle(' + i + ')"></span>' +
+      '<span class="txt">' + t.text + '</span>' +
+      '</div>';
+  });
+  document.querySelector('.list').innerHTML = html;
+}
+
+function addTodo() {
+  var inp = document.querySelector('.inp');
+  if (inp.value == '') {
+    inp.className = 'inp error';
+    return;
+  }
+  inp.className = 'inp';
+  todos.push({ text: inp.value, done: false });
+  inp.value = '';
+  draw();
+}
+
+function toggle(i) { todos[i].done = !todos[i].done; draw(); }
+
+draw();
+</script>
+</body>
+</html>

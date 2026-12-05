@@ -1,0 +1,43 @@
+/* 디자인 변수 */
+:root {
+  /* 색 */
+  --color-text: #1f1f1f;
+  --color-text-muted: #6b6b6b;
+  --color-bg: #fff;
+  --color-bg-muted: #f2f2f2;
+  --color-border: #e0e0e0;
+  --color-primary: #c2410c;
+  --color-accent: #f15a2b;
+
+  /* 그림자 */
+  --shadow-card: 0 0.25rem 1.5rem rgb(0 0 0 / 6%);
+  --shadow-raised: 0 0.0625rem 0.125rem rgb(0 0 0 / 8%);
+
+  /* 간격 */
+  --space-0-5: 0.125rem;
+  --space-1: 0.25rem;
+  --space-1-5: 0.375rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-3-5: 0.875rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-20: 5rem;
+
+  /* 글꼴 */
+  --font-family-base: "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.5rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --line-height-base: 1.5;
+
+  /* 둥근 모서리 */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.625rem;
+  --radius-xl: 1rem;
+}
