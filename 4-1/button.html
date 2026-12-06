@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Button</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f7f7f7;
+        font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      }
+
+      .button-group {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 78px;
+        height: 42px;
+        padding: 0 22px;
+        border: 1px solid transparent;
+        border-radius: 8px;
+        font-family: inherit;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1;
+        cursor: pointer;
+        transition:
+          background-color 0.2s,
+          border-color 0.2s,
+          color 0.2s;
+      }
+
+      .btn:focus-visible {
+        outline: 2px solid #c2410c;
+        outline-offset: 2px;
+      }
+
+      /* Primary */
+      .btn-primary {
+        background: #c2410c;
+        color: #fff;
+      }
+      .btn-primary:hover {
+        background: #9a3412;
+      }
+
+      /* Secondary */
+      .btn-secondary {
+        background: #fff;
+        border-color: #e0e0e0;
+        color: #111;
+      }
+      .btn-secondary:hover {
+        background: #f0f0f0;
+      }
+
+      /* Text */
+      .btn-text {
+        background: transparent;
+        color: #666;
+      }
+      .btn-text:hover {
+        color: #111;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="button-group">
+      <button type="button" class="btn btn-primary">버튼</button>
+      <button type="button" class="btn btn-secondary">버튼</button>
+      <button type="button" class="btn btn-text">버튼</button>
+    </div>
+  </body>
+</html>
