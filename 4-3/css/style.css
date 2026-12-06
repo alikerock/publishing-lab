@@ -1,0 +1,179 @@
+/* 이지몰 메인 스타일 (4-3: 값을 css/tokens.css 변수로 교체) */
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-40);
+}
+
+/* 헤더 */
+.header {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-40);
+  min-height: 80px;
+}
+
+.header__logo img {
+  width: 66px;
+}
+
+.gnb__list {
+  display: flex;
+  gap: var(--space-24);
+}
+
+.gnb__link {
+  display: block;
+  padding: var(--space-8);
+  font-weight: 500;
+}
+
+.gnb__link--point {
+  color: var(--color-primary-dark);
+}
+
+.header__util {
+  display: flex;
+  gap: var(--space-24);
+  margin-left: auto;
+  font-size: var(--font-size-small);
+}
+
+/* 메인 배너 */
+.hero {
+  padding: var(--space-80) 0;
+  color: var(--color-bg);
+  background: linear-gradient(90deg, var(--color-primary), #f7934c);
+}
+
+.hero__eyebrow {
+  font-size: var(--font-size-small);
+  font-weight: 700;
+}
+
+.hero__title {
+  margin-top: var(--space-16);
+  font-size: var(--font-size-hero);
+}
+
+.hero__desc {
+  margin-top: var(--space-16);
+  font-size: var(--font-size-price);
+}
+
+.hero__cta {
+  display: inline-block;
+  margin-top: var(--space-24);
+  padding: 12px var(--space-24);
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+}
+
+/* 카테고리 */
+.category {
+  padding-top: var(--space-40);
+}
+
+.category__list {
+  display: flex;
+  gap: 12px;
+}
+
+.category__link {
+  display: block;
+  padding: var(--space-8) 20px;
+  font-size: var(--font-size-small);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+}
+
+.category__link[aria-current="page"] {
+  color: var(--color-bg);
+  background: var(--color-text);
+  border-color: var(--color-text);
+}
+
+/* 상품 목록 */
+.products {
+  padding: var(--space-40) 0 var(--space-80);
+}
+
+.products__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-24);
+}
+
+.products__title {
+  font-size: var(--font-size-title);
+}
+
+.products__more {
+  font-size: var(--font-size-small);
+  color: var(--color-text-sub);
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-24);
+}
+
+.product {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.product__img {
+  width: 100%;
+}
+
+.product__name {
+  overflow: hidden;
+  display: -webkit-box;
+  padding: 12px var(--space-16) 0;
+  font-size: var(--font-size-body);
+  font-weight: 500;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.product__price {
+  padding: 4px var(--space-16) 20px;
+  font-size: var(--font-size-price);
+  font-weight: 700;
+}
+
+.product__rate {
+  color: var(--color-primary-dark);
+}
+
+.product__price del {
+  display: block;
+  font-size: var(--font-size-small);
+  font-weight: 400;
+  color: var(--color-text-sub);
+}
+
+/* 푸터 */
+.footer {
+  padding: var(--space-40) 0;
+  font-size: var(--font-size-small);
+  color: var(--color-text-sub);
+  background: var(--color-bg-muted);
+}
+
+.footer__logo {
+  margin-bottom: var(--space-8);
+  font-size: var(--font-size-price);
+  color: var(--color-text);
+}

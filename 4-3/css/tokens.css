@@ -1,0 +1,30 @@
+/* 디자인 토큰 — Figma 변수에서 생성 (px → rem, 1rem = 16px) */
+:root {
+  /* 색상 */
+  --color-primary: #f15a2b;
+  --color-primary-dark: #c2410c;
+  --color-text: #1f1f1f;
+  --color-text-sub: #6b6b6b;
+  --color-bg: #ffffff;
+  --color-bg-muted: #f2f2f2;
+  --color-border: #e0e0e0;
+  --color-error: #d93025;
+
+  /* 간격 */
+  --space-8: 0.5rem;
+  --space-16: 1rem;
+  --space-24: 1.5rem;
+  --space-40: 2.5rem;
+  --space-80: 5rem;
+
+  /* 글꼴 크기 */
+  --font-size-small: 0.875rem;
+  --font-size-body: 1rem;
+  --font-size-price: 1.125rem;
+  --font-size-title: 1.5rem;
+  --font-size-hero: 2.5rem;
+
+  /* 모서리 */
+  --radius-sm: 0.5rem;
+  --radius-card: 0.75rem;
+}

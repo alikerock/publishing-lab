@@ -1,0 +1,13 @@
+4-3 Figma 변수를 토큰 CSS로
+
+
+Figma 변수를 읽어서 css/tokens.css를 만들어줘.
+프레임: https://www.figma.com/design/C33Iqdy4eqCg51gF6U9BaN/%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%85%94%EB%A5%BC-%EC%9C%84%ED%95%9C-Claude-Code-%EC%8B%A4%EC%8A%B5-%EC%8B%9C%EC%95%88?node-id=3-2&t=U5mqwoL5Sq6S96HZ-4
+
+- 이름은 --color-, --space-, --font-size- 형식
+- px는 rem으로 변환
+그다음 css/style.css의 직접 쓴 값을 토큰으로 바꿔줘.
+토큰에 없는 값은 목록으로 따로 알려줘.
+
+요청2
+css/base도 직접 쓴 값을 토큰으로 바꿔줘.
