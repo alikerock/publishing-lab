@@ -1,0 +1,44 @@
+4-4_Figma_컴포넌트를_마크업으로
+
+Figma의 상품 카드 컴포넌트를 읽어줘: 
+
+https://www.figma.com/design/C33Iqdy4eqCg51gF6U9BaN/%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%85%94%EB%A5%BC-%EC%9C%84%ED%95%9C-Claude-Code-%EC%8B%A4%EC%8A%B5-%EC%8B%9C%EC%95%88?node-id=2-39&t=U5mqwoL5Sq6S96HZ-4
+
+(변형: 기본, 할인, 품절, 신상품)
+
+- 하나의 card 블록 + 변형별 modifier
+- 색과 간격은 tokens.css 변수만
+- 할인 정가는 del, 품절은 화면 밖 안내 텍스트
+- docs/components.html에 변형 4개 예시 페이지
+- 읽은 내용은 design/design-notes.md에 추가
+
+
+
+item-101.jpg
+item-101@2x.jpg
+
+item-101~108
+
+
+---------------
+images 폴더내 상품파일확인하고 html 수정
+태블릿, 모바일 접속시에는 2배이미지가 반영되도록 수정.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
