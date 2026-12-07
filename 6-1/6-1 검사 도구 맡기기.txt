@@ -1,0 +1,42 @@
+6-1 검사 도구 맡기기
+
+이 프로젝트에 검사 도구를 설정해줘.
+
+- html-validate, stylelint, axe 접근성 검사
+- package.json scripts에 lint:html, lint:css,
+  test:a11y, check(전체) 추가
+- CLAUDE.md 규칙과 맞게 설정 파일 작성
+그 다음 npm run check를 실행하고
+결과를 "자동 수정 가능"과 "사람 판단 필요"로 나눠줘
+
+--------------------
+check로 검사 실행 후 기존의 review.md는 초기화하고, 검사결과와 사람이 판단할 부분을 생성해줘.
+
+package.json에서 todo 폴더 관련 내용 제거
+
+--------------------
+check 실행후 review.md 생성
+
+--------------------
+check 실행 오류 자동 수정, px -> rem 변환
+--------------------
+lighthouse 검사도 package.json에 추가
+lighthouse로 접근성, 권장사항 점수를 확인하고 review.md에 추가
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
