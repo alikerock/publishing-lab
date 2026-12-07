@@ -1,0 +1,86 @@
+{
+  "rules": {
+    "declaration-no-important": true,
+    "selector-max-id": 0,
+    "selector-class-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      {
+        "message": "클래스는 BEM(block__element--modifier, 소문자-하이픈)이어야 합니다"
+      }
+    ],
+    "media-feature-range-notation": null,
+    "media-feature-name-value-allowed-list": {
+      "min-width": [
+        "/^(768|1280)px$/"
+      ]
+    },
+    "media-feature-name-allowed-list": [
+      "min-width",
+      "prefers-reduced-motion",
+      "hover"
+    ],
+    "color-no-hex": true,
+    "function-disallowed-list": [
+      "rgb",
+      "rgba",
+      "hsl",
+      "hsla"
+    ],
+    "color-named": "never",
+    "declaration-property-value-allowed-list": {
+      "/^font-size$/": [
+        "/^var[(]/",
+        "/rem$/",
+        "inherit",
+        "100%",
+        "0"
+      ],
+      "height": [
+        "auto",
+        "100%",
+        "1px",
+        "0",
+        "inherit"
+      ]
+    },
+    "unit-disallowed-list": [
+      [
+        "px"
+      ],
+      {
+        "ignoreProperties": {
+          "px": [
+            "/^border/",
+            "/^outline/",
+            "box-shadow",
+            "/^(width|height|margin)$/"
+          ]
+        },
+        "ignoreMediaFeatureNames": {
+          "px": [
+            "min-width"
+          ]
+        }
+      }
+    ],
+    "block-no-empty": true,
+    "color-no-invalid-hex": true,
+    "declaration-block-no-duplicate-properties": true,
+    "no-duplicate-selectors": true,
+    "selector-pseudo-element-no-unknown": true,
+    "property-no-unknown": true
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/tokens.css"
+      ],
+      "rules": {
+        "color-no-hex": null,
+        "function-disallowed-list": null,
+        "unit-disallowed-list": null,
+        "declaration-property-value-allowed-list": null
+      }
+    }
+  ]
+}

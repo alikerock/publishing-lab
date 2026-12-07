@@ -1,0 +1,73 @@
+6-2 브라우저 화면 확인 자동화
+
+검사관련 패키지 설치
+npm install
+
+-------------------
+# Playwright MCP 추가 (로컬에서 실행)
+claude mcp add playwright npx @playwright/mcp@latest
+
+# Claude Code에서 확인
+/mcp
+
+-----------------
+Live Server 주소의 index.html을 열어서
+360, 768, 1280px 너비로 전체 화면 스크린샷을
+capture/ 폴더에 저장해줘.
+
+design/screens/ 폴더의 시안과 비교해서
+다른 곳을 영역별 목록으로 정리해줘.
+고치지는 말고 목록만.
+-----------------
+
+1280 구간 메뉴 간격  40px로 , 로그인 위치 디자인과 일치
+-----------------
+화면체크 자동화
+
+방금 Playwright MCP로 확인한 화면 검수를
+npm 명령으로 다시 돌릴 수 있게 만들어줘.
+
+- tests/screens.cjs: 360, 768, 1280px에서
+  index.html 전체 화면을 capture/에 저장
+- 각 너비에서 가로 스크롤이 생기면 실패 처리
+- package.json scripts에 test:screen 추가하고
+  check 마지막에 이어 붙이기
+그다음 npm run check를 실행해서 결과를 보여줘
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
