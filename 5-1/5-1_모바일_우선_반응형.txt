@@ -1,0 +1,60 @@
+5-1 모바일 우선 반응형
+
+쇼핑몰 메인 시안 세 장을 비교해서 반응형 구현 계획을 표로 정리해줘.
+- PC 1280: https://www.figma.com/design/C33Iqdy4eqCg51gF6U9BaN/%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%85%94%EB%A5%BC-%EC%9C%84%ED%95%9C-Claude-Code-%EC%8B%A4%EC%8A%B5-%EC%8B%9C%EC%95%88?node-id=4-2&t=U5mqwoL5Sq6S96HZ-4
+- 태블릿 768: https://www.figma.com/design/C33Iqdy4eqCg51gF6U9BaN/%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%85%94%EB%A5%BC-%EC%9C%84%ED%95%9C-Claude-Code-%EC%8B%A4%EC%8A%B5-%EC%8B%9C%EC%95%88?node-id=4-123&t=U5mqwoL5Sq6S96HZ-4
+- 모바일 360: https://www.figma.com/design/C33Iqdy4eqCg51gF6U9BaN/%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%85%94%EB%A5%BC-%EC%9C%84%ED%95%9C-Claude-Code-%EC%8B%A4%EC%8A%B5-%EC%8B%9C%EC%95%88?node-id=4-232&t=U5mqwoL5Sq6S96HZ-11
+
+- 프레임마다 한 번씩만 읽기 (MCP 3회)
+- 표 열: 영역 | ~767px | 768px~ |
+  1280px~ | 시안에 없는 부분(추측)
+- 영역마다 grid와 flex 중 무엇을 쓸지
+- 기준점은 CLAUDE.md의 768, 1280px
+
+-----------------------------
+추측 부분은 아래 내용으로 정리해서 
+docs/repsponsive.md로 저장해줘.
+
+주메뉴: 접근성 고려 구현
+유틸메뉴: 장바구니 개수 배지 유지
+메인 배너: 4.5:1 대비를 유지하도록 단색 처리
+카테고리: 스크롤 가능 표시, 현재 상태 표시
+신상품 제목줄: 더보기 링크 빈값(#) 유지
+상품목록: 1fr으로 더 유연하게
+상품카드: flex 속성으로 높이가 stretch, 즉 모든 카드의 높이를 동일하게 유지
+156카드에서 2줄이상이면 말줄임 표시, 카드 높이는 모두 동일하도록
+
+-----------------------------
+반응형 진행
+
+-----------------------------
+햄버거 버튼은 768이하 구간에서만 표시
+
+기준점별 반응형 주요 설정을 docs/repsponsive.md에 표로 정리해줘
+-----------------------------
+세 시안을 비교해 정리한 반응형 계획, 시안에 없는 부분 결정 포함해서 
+docs/repsponsive.md에 표로 정리해줘
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
