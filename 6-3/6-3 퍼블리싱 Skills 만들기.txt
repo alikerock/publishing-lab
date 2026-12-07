@@ -1,0 +1,35 @@
+6-3 퍼블리싱 Skills 만들기
+
+[ a11y-check ]
+.claude/skills/a11y-check/SKILL.md를 만들어줘.
+- description: 접근성 검사 요청이나 마크업 완료 후에 쓴다
+- 절차:
+  1. npm run test:a11y → axe 위반 목록
+  2. npm run test:lighthouse → 접근성 점수와 감점 항목
+  3. npm run test:screen → 360/768/1280 캡처, 가로 스크롤 확인
+  4. 캡처를 보고 포커스 표시, 확대 시 깨짐을 확인
+  5. "자동 수정 가능 / 사람 판단 필요"로 분류
+- 하지 말 것: 시안 색 바꾸기, alt 문구 추측, 점수만 보고 끝내기
+- 결과: docs/review.md에 날짜, 점수, 표로 추가
+
+[standard-check]
+.claude/skills/standard-check/SKILL.md를 만들어줘.
+- description: 표준 검사, lint 요청이나 커밋 전에 쓴다
+- 절차:
+  1. npm run lint:html, npm run lint:css 실행
+  2. 오류를 파일:줄 기준으로 정리하고 CLAUDE.md 규칙과 대조
+  3. 자동 수정 가능한 것만 고치고 다시 실행해 0건 확인
+- 하지 말 것: .htmlvalidate.json, .stylelintrc.json을 고쳐 오류 없애기,
+  package.json scripts 바꾸기
+- 결과: 고친 것 / 남은 것 / 규칙 예외 제안
+
+[publish-guide]
+.claude/skills/publish-guide/SKILL.md를 만들어줘.
+- description: 결과물 전달 전 가이드 문서 요청 시 쓴다
+- 절차:
+  1. npm run check로 현재 상태 확인 (실패해도 멈추지 말고 기록)
+  2. 폴더 구조, tokens.css 토큰, 컴포넌트 클래스와 사용 예
+  3. docs/responsive.md 기준점, JS 동작 요약
+  4. 검사 명령 6개 설명과 docs/review.md의 남은 항목
+- 하지 말 것: 코드 수정, 코드에 없는 기능 쓰기
+- 결과: docs/guide.md
