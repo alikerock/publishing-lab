@@ -1,0 +1,10 @@
+5-4 TodoList 동적 콘텐츠 접근성
+
+[Windows]
+단축키: Windows + Ctrl + Enter 
+
+[Mac]
+단축키: Command(⌘) + F5 
+
+-------------------
+TodoList에서 접근성 문제를 찾아 목록으로 보여줘
