@@ -6,7 +6,7 @@
 
 - 메인의 **카테고리는 필터가 아니라 링크**입니다. 지금은 `href="#"`이므로 실제 주소를 넣어야 합니다. ([6.4](#64-카테고리-링크))
 - 빠른 보기 모달은 **`li.product`의 `data-id`**로 상품을 구분합니다. 상품을 출력할 때 꼭 넣으세요. ([6.2](#62-빠른-보기-모달-indexhtml))
-- 기획전의 상품 카드 마크업은 `docs/components.html`과 다릅니다. ([4.7](#47-상품-카드-card--기획전))
+- 상품 카드는 메인·기획전 모두 **링크에 상품명만** 넣고 CSS로 클릭 영역을 카드 전체로 넓힙니다. ([4.4](#44-메인-상품-category-products-product), [4.7](#47-상품-카드-card--기획전))
 
 ## 1. 현재 상태
 
@@ -192,24 +192,23 @@ CSS는 `tokens.css` → `base.css` → `style.css` 순서로 불러옵니다. `m
 | `.products` | `__head` `__title` `__more` | - |
 | `.category` | `__list` `__tab` `__panel` | `__tab[aria-current="true"]`(현재 카테고리 모양) |
 | `.product-list` | - | 2 / 3 / 4열 |
-| `.product` | `__link` `__img` `__name` `__price` `__rate` `__quick` | - |
+| `.product` | `__name` `__link` `__price` `__rate` `__media` `__img` `__quick` | - |
 
 ```html
 <li class="product" data-id="103">
-  <a class="product__link" href="#item-103">
-    <picture>
-      <source media="(max-width: 1279px)" srcset="images/item-103@2x.jpg">
-      <img class="product__img" src="images/item-103.jpg" alt="다운 숏 패딩" width="280" height="280">
-    </picture>
-    <p class="product__name">다운 숏 패딩</p>
-    <p class="product__price"><span class="product__rate">30%</span> 111,300원 <del><span class="blind">정가</span> 159,000원</del></p>
-  </a>
+  <h3 class="product__name"><a class="product__link" href="#item-103">다운 숏 패딩</a></h3>
+  <p class="product__price"><span class="product__rate">30%</span> 111,300원 <del><span class="blind">정가</span> 159,000원</del></p>
+  <picture class="product__media">
+    <source media="(max-width: 1279px)" srcset="images/item-103@2x.jpg">
+    <img class="product__img" src="images/item-103.jpg" alt="" width="280" height="280">
+  </picture>
   <button class="product__quick" type="button">빠른 보기<span class="blind"> 다운 숏 패딩</span></button>
 </li>
 ```
 
 - `li.product`의 `data-id`는 상품 번호입니다. 모달이 이 값으로 설명과 색상을 찾습니다.
-- `__quick`은 `a` 바깥에 둡니다. 숨김 글자에 상품명을 넣어야 버튼이 서로 구분됩니다.
+- 링크에는 상품명만 넣습니다. `.product__link::after`가 카드 전체를 덮습니다. 마크업은 상품명이 먼저이고 CSS `order`로 이미지가 위에 옵니다. 이미지는 상품명이 바로 있어 `alt=""`입니다.
+- `__quick`은 `a` 바깥에 두고, 링크 덮개보다 위(`z-index: 2`)에 있어야 눌립니다. 숨김 글자에 상품명을 넣어야 버튼이 서로 구분됩니다.
 - 품절은 상품명 끝에 `" (품절)"`을 붙입니다. 모달은 이 문자열을 지우고 제목을 만듭니다.
 - 상품명은 2줄을 넘으면 말줄임합니다.
 
@@ -252,7 +251,7 @@ CSS는 `tokens.css` → `base.css` → `style.css` 순서로 불러옵니다. `m
 | `.card-list` | - | 2열, 1280px~ 4열 |
 | `.promo-products` | `__head` `__title` `__count` `__list` | `__list`는 `.card-list`와 함께 쓰며 768px~ 3열 |
 
-**권장 구조** (`docs/components.html`): 링크에는 상품명만 넣고, `.card__link::after`가 카드 전체를 덮습니다. 마크업은 정보가 먼저이고 CSS `order`로 이미지가 위에 옵니다.
+**구조**: 링크에는 상품명만 넣고, `.card__link::after`가 카드 전체를 덮습니다. 마크업은 정보가 먼저이고 CSS `order`로 이미지가 위에 옵니다.
 
 ```html
 <li>
@@ -270,7 +269,7 @@ CSS는 `tokens.css` → `base.css` → `style.css` 순서로 불러옵니다. `m
 </li>
 ```
 
-**현재 `event.html`은 이 구조가 아닙니다.** `li.card > a.card__link`가 카드 내용 전체를 감싸고 상품명은 `p`입니다. 그래서 링크 이름이 가격까지 포함해 길고, 상품이 제목 목록에 나오지 않습니다. 템플릿을 만들 때는 권장 구조를 쓰세요.
+`event.html`은 `li.card`를 쓰고, `docs/components.html`은 `li > article.card`를 씁니다. 품절은 링크 안에 `<span class="blind"> (품절)</span>`을 넣고 화면의 "품절" 라벨은 `aria-hidden="true"`로 둡니다.
 
 ### 4.8 유의 사항 (`.notice`)
 
@@ -434,7 +433,6 @@ CSS는 `tokens.css` → `base.css` → `style.css` 순서로 불러옵니다. `m
 | # | 항목 | 위치 | 비고 |
 |---|---|---|---|
 | 1 | 갈 곳 없는 링크 | 두 페이지 | 카테고리(`#`), `#new·best·outer·knit·search·cart·login`, `#item-*`, "더보기", 상세 보기. 주소 결정 필요 |
-| 2 | 상품 링크의 포커스 표시가 잘림 | `.product` (`overflow: hidden`) | 메인 상품 전체 |
 | 3 | 배너 버튼의 포커스 표시가 안 보이거나 흐림 | `.hero__cta` | outline 색이 배너 배경과 같거나 비슷함 |
 | 4 | 메인 배너 흰 글자 대비 부족 (768px~) | `.hero` | 작은 글자 약 3.0~3.4:1 (검수 때 추정, 기준 4.5:1). 디자인 결정 필요 |
 | 5 | 글자만 200%일 때 상품 가격 잘림 | `.card`, `.product` | 디자인 결정 필요 |
@@ -443,7 +441,6 @@ CSS는 `tokens.css` → `base.css` → `style.css` 순서로 불러옵니다. `m
 
 | # | 항목 | 위치 | 비고 |
 |---|---|---|---|
-| 6 | 상품 카드가 권장 구조가 아님 | `event.html` | `review.md`의 수정 기록에는 "해결"로 되어 있으나 `event.html`에는 반영되지 않음. `docs/components.html`만 반영 |
 | 7 | 장바구니 담기 미구현, 품절 상품도 버튼 활성 | 빠른 보기 모달 | 설명·색상은 샘플 데이터 |
 | 8 | 글자만 200%일 때 PC 주 메뉴가 세로로 쌓임 | `.gnb__link` | 디자인 결정 필요 |
 | 9 | 기획 상품 8개가 모두 `no-image.png` | `event.html` | `images/item-201~208.jpg` 파일은 있으나 연결 안 됨. 사진 내용 확인 필요 |
