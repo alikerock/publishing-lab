@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이지몰 - 겨울 시즌 최대 50%</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="이지몰 겨울 시즌 세일과 신상품을 만나 보세요.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="header">
+    <div class="inner header__inner">
+      <button class="header__menu-btn" type="button" aria-expanded="false" aria-controls="gnb">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span class="blind">메뉴</span>
+      </button>
+      <h1 class="header__logo"><a href="index.html"><img src="images/logo.svg" alt="이지몰" width="66" height="32"></a></h1>
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <button class="gnb__close" type="button">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg>
+          <span class="blind">메뉴 닫기</span>
+        </button>
+        <ul class="gnb__list">
+          <li><a class="gnb__link" href="#new">신상품</a></li>
+          <li><a class="gnb__link" href="#best">베스트</a></li>
+          <li><a class="gnb__link" href="#outer">아우터</a></li>
+          <li><a class="gnb__link" href="#knit">니트</a></li>
+          <li><a class="gnb__link gnb__link--point" href="event.html">기획전</a></li>
+          <li class="gnb__item--util"><a class="gnb__link" href="#search">검색</a></li>
+          <li class="gnb__item--util"><a class="gnb__link" href="#login">로그인</a></li>
+        </ul>
+      </nav>
+      <ul class="header__util">
+        <li class="header__util-item--pc">
+          <a class="header__link" href="#search">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span class="blind">검색</span>
+          </a>
+        </li>
+        <li>
+          <a class="header__link" href="#cart">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h3l2.4 12h10.2L20 7H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+            <span class="header__label">장바구니</span>
+            <span class="header__badge">3<span class="blind">개</span></span>
+          </a>
+        </li>
+        <li class="header__util-item--pc"><a class="header__link" href="#login">로그인</a></li>
+      </ul>
+    </div>
+  </header>
+  <div class="dim"></div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="inner hero__inner">
+        <p class="hero__eyebrow">WINTER SALE</p>
+        <h2 class="hero__title" id="hero-title">겨울 시즌 최대 50%</h2>
+        <p class="hero__desc">12월 31일까지 아우터·니트 전 품목</p>
+        <a class="hero__cta" href="event.html">기획전 보러 가기</a>
+      </div>
+    </section>
+    <section class="products" aria-labelledby="new-title">
+      <div class="inner">
+        <div class="products__head">
+          <h2 class="products__title" id="new-title">신상품</h2>
+          <a class="products__more" href="#new">더보기<span class="blind"> 신상품</span></a>
+        </div>
+        <div class="category">
+          <ul class="category__list">
+            <li>
+              <a class="category__tab" href="#" aria-current="true">전체</a>
+            </li>
+            <li>
+              <a class="category__tab" href="#">아우터</a>
+            </li>
+            <li>
+              <a class="category__tab" href="#">니트</a>
+            </li>
+            <li>
+              <a class="category__tab" href="#">팬츠</a>
+            </li>
+            <li>
+              <a class="category__tab" href="#">액세서리</a>
+            </li>
+            <li>
+              <a class="category__tab" href="#">세일</a>
+            </li>
+          </ul>
+        <div class="category__panel" id="panel-0">
+          <ul class="product-list">
+            <li class="product" data-id="101">
+              <a class="product__link" href="#item-101">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-101@2x.jpg">
+                  <img class="product__img" src="images/item-101.jpg" alt="울 블렌드 머플러" width="280" height="280">
+                </picture>
+                <p class="product__name">울 블렌드 머플러</p>
+                <p class="product__price">39,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 울 블렌드 머플러</span></button>
+            </li>
+            <li class="product" data-id="102">
+              <a class="product__link" href="#item-102">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-102@2x.jpg">
+                  <img class="product__img" src="images/item-102.jpg" alt="캐시미어 니트 비니" width="280" height="280">
+                </picture>
+                <p class="product__name">캐시미어 니트 비니</p>
+                <p class="product__price">29,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 캐시미어 니트 비니</span></button>
+            </li>
+            <li class="product" data-id="103">
+              <a class="product__link" href="#item-103">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-103@2x.jpg">
+                  <img class="product__img" src="images/item-103.jpg" alt="다운 숏 패딩" width="280" height="280">
+                </picture>
+                <p class="product__name">다운 숏 패딩</p>
+                <p class="product__price"><span class="product__rate">30%</span> 111,300원 <del><span class="blind">정가</span> 159,000원</del></p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 다운 숏 패딩</span></button>
+            </li>
+            <li class="product" data-id="104">
+              <a class="product__link" href="#item-104">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-104@2x.jpg">
+                  <img class="product__img" src="images/item-104.jpg" alt="양털 플리스 집업" width="280" height="280">
+                </picture>
+                <p class="product__name">양털 플리스 집업</p>
+                <p class="product__price">59,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 양털 플리스 집업</span></button>
+            </li>
+            <li class="product" data-id="105">
+              <a class="product__link" href="#item-105">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-105@2x.jpg">
+                  <img class="product__img" src="images/item-105.jpg" alt="코듀로이 와이드 팬츠" width="280" height="280">
+                </picture>
+                <p class="product__name">코듀로이 와이드 팬츠</p>
+                <p class="product__price"><span class="product__rate">30%</span> 34,300원 <del><span class="blind">정가</span> 49,000원</del></p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 코듀로이 와이드 팬츠</span></button>
+            </li>
+            <li class="product" data-id="106">
+              <a class="product__link" href="#item-106">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-106@2x.jpg">
+                  <img class="product__img" src="images/item-106.jpg" alt="터치스크린 니트 장갑" width="280" height="280">
+                </picture>
+                <p class="product__name">터치스크린 니트 장갑 (품절)</p>
+                <p class="product__price">19,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 터치스크린 니트 장갑</span></button>
+            </li>
+            <li class="product" data-id="107">
+              <a class="product__link" href="#item-107">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-107@2x.jpg">
+                  <img class="product__img" src="images/item-107.jpg" alt="경량 구스 조끼" width="280" height="280">
+                </picture>
+                <p class="product__name">경량 구스 조끼</p>
+                <p class="product__price">89,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 경량 구스 조끼</span></button>
+            </li>
+            <li class="product" data-id="108">
+              <a class="product__link" href="#item-108">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-108@2x.jpg">
+                  <img class="product__img" src="images/item-108.jpg" alt="울 혼방 롱 코트" width="280" height="280">
+                </picture>
+                <p class="product__name">울 혼방 롱 코트</p>
+                <p class="product__price">229,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 울 혼방 롱 코트</span></button>
+            </li>
+          </ul>
+        </div>
+        <div class="category__panel" id="panel-1" hidden>
+          <ul class="product-list">
+            <li class="product" data-id="103">
+              <a class="product__link" href="#item-103">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-103@2x.jpg">
+                  <img class="product__img" src="images/item-103.jpg" alt="다운 숏 패딩" width="280" height="280">
+                </picture>
+                <p class="product__name">다운 숏 패딩</p>
+                <p class="product__price"><span class="product__rate">30%</span> 111,300원 <del><span class="blind">정가</span> 159,000원</del></p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 다운 숏 패딩</span></button>
+            </li>
+            <li class="product" data-id="107">
+              <a class="product__link" href="#item-107">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-107@2x.jpg">
+                  <img class="product__img" src="images/item-107.jpg" alt="경량 구스 조끼" width="280" height="280">
+                </picture>
+                <p class="product__name">경량 구스 조끼</p>
+                <p class="product__price">89,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 경량 구스 조끼</span></button>
+            </li>
+            <li class="product" data-id="108">
+              <a class="product__link" href="#item-108">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-108@2x.jpg">
+                  <img class="product__img" src="images/item-108.jpg" alt="울 혼방 롱 코트" width="280" height="280">
+                </picture>
+                <p class="product__name">울 혼방 롱 코트</p>
+                <p class="product__price">229,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 울 혼방 롱 코트</span></button>
+            </li>
+          </ul>
+        </div>
+        <div class="category__panel" id="panel-2" hidden>
+          <ul class="product-list">
+            <li class="product" data-id="102">
+              <a class="product__link" href="#item-102">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-102@2x.jpg">
+                  <img class="product__img" src="images/item-102.jpg" alt="캐시미어 니트 비니" width="280" height="280">
+                </picture>
+                <p class="product__name">캐시미어 니트 비니</p>
+                <p class="product__price">29,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 캐시미어 니트 비니</span></button>
+            </li>
+            <li class="product" data-id="106">
+              <a class="product__link" href="#item-106">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-106@2x.jpg">
+                  <img class="product__img" src="images/item-106.jpg" alt="터치스크린 니트 장갑" width="280" height="280">
+                </picture>
+                <p class="product__name">터치스크린 니트 장갑 (품절)</p>
+                <p class="product__price">19,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 터치스크린 니트 장갑</span></button>
+            </li>
+          </ul>
+        </div>
+        <div class="category__panel" id="panel-3" hidden>
+          <ul class="product-list">
+            <li class="product" data-id="105">
+              <a class="product__link" href="#item-105">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-105@2x.jpg">
+                  <img class="product__img" src="images/item-105.jpg" alt="코듀로이 와이드 팬츠" width="280" height="280">
+                </picture>
+                <p class="product__name">코듀로이 와이드 팬츠</p>
+                <p class="product__price"><span class="product__rate">30%</span> 34,300원 <del><span class="blind">정가</span> 49,000원</del></p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 코듀로이 와이드 팬츠</span></button>
+            </li>
+          </ul>
+        </div>
+        <div class="category__panel" id="panel-4" hidden>
+          <ul class="product-list">
+            <li class="product" data-id="101">
+              <a class="product__link" href="#item-101">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-101@2x.jpg">
+                  <img class="product__img" src="images/item-101.jpg" alt="울 블렌드 머플러" width="280" height="280">
+                </picture>
+                <p class="product__name">울 블렌드 머플러</p>
+                <p class="product__price">39,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 울 블렌드 머플러</span></button>
+            </li>
+            <li class="product" data-id="102">
+              <a class="product__link" href="#item-102">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-102@2x.jpg">
+                  <img class="product__img" src="images/item-102.jpg" alt="캐시미어 니트 비니" width="280" height="280">
+                </picture>
+                <p class="product__name">캐시미어 니트 비니</p>
+                <p class="product__price">29,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 캐시미어 니트 비니</span></button>
+            </li>
+            <li class="product" data-id="106">
+              <a class="product__link" href="#item-106">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-106@2x.jpg">
+                  <img class="product__img" src="images/item-106.jpg" alt="터치스크린 니트 장갑" width="280" height="280">
+                </picture>
+                <p class="product__name">터치스크린 니트 장갑 (품절)</p>
+                <p class="product__price">19,000원</p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 터치스크린 니트 장갑</span></button>
+            </li>
+          </ul>
+        </div>
+        <div class="category__panel" id="panel-5" hidden>
+          <ul class="product-list">
+            <li class="product" data-id="103">
+              <a class="product__link" href="#item-103">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-103@2x.jpg">
+                  <img class="product__img" src="images/item-103.jpg" alt="다운 숏 패딩" width="280" height="280">
+                </picture>
+                <p class="product__name">다운 숏 패딩</p>
+                <p class="product__price"><span class="product__rate">30%</span> 111,300원 <del><span class="blind">정가</span> 159,000원</del></p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 다운 숏 패딩</span></button>
+            </li>
+            <li class="product" data-id="105">
+              <a class="product__link" href="#item-105">
+                <picture>
+                  <source media="(max-width: 1279px)" srcset="images/item-105@2x.jpg">
+                  <img class="product__img" src="images/item-105.jpg" alt="코듀로이 와이드 팬츠" width="280" height="280">
+                </picture>
+                <p class="product__name">코듀로이 와이드 팬츠</p>
+                <p class="product__price"><span class="product__rate">30%</span> 34,300원 <del><span class="blind">정가</span> 49,000원</del></p>
+              </a>
+              <button class="product__quick" type="button">빠른 보기<span class="blind"> 코듀로이 와이드 팬츠</span></button>
+            </li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="inner">
+      <p class="footer__logo"><strong>이지몰</strong></p>
+      <address class="footer__info">
+        <span>(주)이지몰 | 대표 홍길동 | 사업자등록번호 000-00-00000</span>
+        <span>서울특별시 중구 세종대로 00 | 고객센터 1588-0000</span>
+        <span>© 2026 EZMALL. All rights reserved.</span>
+      </address>
+    </div>
+  </footer>
+  <dialog class="quick" id="quick" aria-labelledby="quick-title">
+    <div class="quick__body">
+      <button class="quick__close" type="button" aria-label="빠른 보기 닫기">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <img class="quick__img" src="images/no-image.png" alt="" width="320" height="320">
+      <div class="quick__info">
+        <h2 class="quick__title" id="quick-title" tabindex="-1">빠른 보기</h2>
+        <p class="quick__price">
+          <span class="quick__rate" hidden></span>
+          <span class="quick__sale"></span>
+          <del class="quick__origin" hidden></del>
+        </p>
+        <p class="quick__desc"></p>
+        <div class="quick__field">
+          <label class="quick__label" for="quick-color">색상</label>
+          <select class="quick__select" id="quick-color"></select>
+        </div>
+        <div class="quick__field">
+          <span class="quick__label" id="quick-qty-label">수량</span>
+          <div class="quick__qty" role="group" aria-labelledby="quick-qty-label">
+            <button class="quick__qty-btn" type="button" data-step="-1" aria-label="수량 줄이기">−</button>
+            <span class="quick__qty-value" aria-live="polite">1</span>
+            <button class="quick__qty-btn" type="button" data-step="1" aria-label="수량 늘리기">+</button>
+          </div>
+        </div>
+        <div class="quick__actions">
+          <button class="btn btn--primary quick__cart" type="button">장바구니 담기</button>
+          <a class="btn btn--outline quick__detail" href="#">상세 보기</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <script src="js/main.js"></script>
+</body>
+</html>

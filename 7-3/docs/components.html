@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>컴포넌트 예시 - 상품 카드</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <main id="main" class="inner">
+    <h1>컴포넌트 예시</h1>
+    <section class="products">
+      <h2 class="products__title">상품 카드 (.card)</h2>
+      <ul class="card-list">
+        <li>
+          <article class="card">
+            <div class="card__info">
+              <h3 class="card__name"><a class="card__link" href="#item-1">울 블렌드 머플러</a></h3>
+              <p class="card__price">39,000원</p>
+            </div>
+            <div class="card__media">
+              <img class="card__img" src="../images/no-image.png" alt="" width="600" height="600">
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card card--sale">
+            <div class="card__info">
+              <h3 class="card__name"><a class="card__link" href="#item-2">울 블렌드 머플러</a></h3>
+              <p class="card__price"><span class="card__rate">30%</span> 27,300원</p>
+              <p class="card__origin"><span class="blind">정가 </span><del>39,000원</del></p>
+            </div>
+            <div class="card__media">
+              <img class="card__img" src="../images/no-image.png" alt="" width="600" height="600">
+              <span class="card__badge">30%<span class="blind"> 할인</span></span>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card card--soldout">
+            <div class="card__info">
+              <h3 class="card__name"><a class="card__link" href="#item-3">울 블렌드 머플러<span class="blind"> (품절된 상품입니다)</span></a></h3>
+              <p class="card__price">39,000원</p>
+            </div>
+            <div class="card__media">
+              <img class="card__img" src="../images/no-image.png" alt="" width="600" height="600">
+              <div class="card__soldout"><span class="card__soldout-label" aria-hidden="true">품절</span></div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card card--new">
+            <div class="card__info">
+              <h3 class="card__name"><a class="card__link" href="#item-4">울 블렌드 머플러</a></h3>
+              <p class="card__price">39,000원</p>
+            </div>
+            <div class="card__media">
+              <img class="card__img" src="../images/no-image.png" alt="" width="600" height="600">
+              <span class="card__badge card__badge--new">NEW<span class="blind"> 신상품</span></span>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

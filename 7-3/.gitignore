@@ -1,0 +1,3 @@
+node_modules/
+# 화면 검수 캡처 (npm run test:screen이 다시 만듦)
+capture/

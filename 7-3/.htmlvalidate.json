@@ -1,0 +1,21 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "no-inline-style": "error",
+    "heading-level": "error",
+    "wcag/h30": "error",
+    "wcag/h37": "error",
+    "input-missing-label": "error",
+    "prefer-native-element": "error",
+    "no-redundant-role": "error",
+    "no-implicit-button-type": "error",
+    "unique-landmark": "error",
+    "no-trailing-whitespace": "off",
+    "void-style": "off",
+    "attribute-boolean-style": "off",
+    "attribute-empty-style": "off",
+    "no-self-closing": "off",
+    "doctype-style": "off",
+    "long-title": "off"
+  }
+}
