@@ -1,0 +1,56 @@
+5-3 모달과 포커스 관리
+
+상품목록에 마우스 호버시 빠른보기 버튼이 나타난다.
+
+버튼을 클릭하면 모달이 화면에 나타난다.
+
+https://www.figma.com/design/C33Iqdy4eqCg51gF6U9BaN/%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%85%94%EB%A5%BC-%EC%9C%84%ED%95%9C-Claude-Code-%EC%8B%A4%EC%8A%B5-%EC%8B%9C%EC%95%88?node-id=5-517&t=U5mqwoL5Sq6S96HZ-4
+
+
+- HTML dialog 요소와 showModal() 사용
+- 열면 모달 제목으로 포커스 이동
+- 닫기 버튼: aria-label="빠른 보기 닫기"
+- Esc와 배경 클릭으로 닫기
+- 닫으면 눌렀던 빠른 보기 버튼으로 포커스 복귀
+- 열려 있는 동안 배경 스크롤 잠금
+
+-----------------------------------------
+내레이터(보이스 오버) 확인하기
+
+[Windows]
+단축키: Windows + Ctrl + Enter 
+(같은 키로 끕니다)
+
+설정: 설정 → 접근성 → 내레이터 켜기
+
+[Mac]
+단축키: Command(⌘) + F5 
+(Touch ID 있는 맥북은 Touch ID를 빠르게 세 번 누르기). 같은 키로 끕니다.
+
+설정: 시스템 설정 → 손쉬운 사용 → VoiceOver 켜기
+
+Siri에게 "VoiceOver 켜 줘"라고 해도 가능
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
