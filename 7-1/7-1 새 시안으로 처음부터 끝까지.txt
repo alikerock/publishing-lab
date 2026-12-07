@@ -1,0 +1,52 @@
+7-1 새 시안으로 처음부터 끝까지
+
+기획전 페이지 시안을 읽어줘: 
+
+https://www.figma.com/design/C33Iqdy4eqCg51gF6U9BaN/%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%85%94%EB%A5%BC-%EC%9C%84%ED%95%9C-Claude-Code-%EC%8B%A4%EC%8A%B5-%EC%8B%9C%EC%95%88?node-id=5-2&t=U5mqwoL5Sq6S96HZ-4
+
+https://www.figma.com/design/C33Iqdy4eqCg51gF6U9BaN/%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%85%94%EB%A5%BC-%EC%9C%84%ED%95%9C-Claude-Code-%EC%8B%A4%EC%8A%B5-%EC%8B%9C%EC%95%88?node-id=5-140&t=U5mqwoL5Sq6S96HZ-4
+
+
+1. 스크린샷 → design/screens/event/
+2. 구조와 텍스트 → design/event-notes.md
+3. 새 변수가 있으면 tokens.css에 추가
+4. 대표 컴포넌트(쿠폰 카드) 세부 정보 → design/event-notes.md에 함께
+
+그 다음 코드 없이 docs/event-structure.md에
+구조 설계표를 만들어줘
+-------------------------
+
+1. 메뉴: 기획전으로 통일
+2. 기획전 페이지 헤더, 푸터는 메인페이지 일치
+3. 토큰: 추가
+4. 색 대비: 배너 색상 흰색으로
+
+위 내용으로 수정하고
+메인페이지에서 기획전보러가기, 상단 메뉴 (세일->기획전)를 클릭하면 event.html 페이지로 이동한다.
+
+섹션별로 마크업 하겠다.
+/markup-section 기획전 배너
+/markup-section 쿠폰 영역
+
+
+웹접근성 검사 실시
+/a11y-check event.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

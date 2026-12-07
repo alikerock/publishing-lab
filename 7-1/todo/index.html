@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>할 일 목록</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="todo-page">
+  <main class="todo">
+    <h1 class="todo__title">할 일 목록</h1>
+    <form class="todo__form" novalidate>
+      <label class="todo__label" for="todo-input">할 일</label>
+      <div class="todo__field">
+        <input class="todo__input" id="todo-input" type="text" placeholder="할 일을 입력하세요" autocomplete="off" aria-describedby="todo-error">
+        <button type="submit" class="btn btn--primary">추가</button>
+      </div>
+      <p class="todo__error" id="todo-error"></p>
+    </form>
+    <div class="todo__toolbar">
+      <div class="todo__filter" role="group" aria-label="목록 필터">
+        <button type="button" class="todo__filter-btn" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" class="todo__filter-btn" data-filter="active" aria-pressed="false">진행 중</button>
+        <button type="button" class="todo__filter-btn" data-filter="done" aria-pressed="false">완료</button>
+      </div>
+      <label class="switch">
+        <input class="switch__input" id="hide-done" type="checkbox" role="switch">
+        <span class="switch__track" aria-hidden="true"></span>
+        완료 항목 숨기기
+      </label>
+    </div>
+    <ul class="todo__list" aria-label="할 일"></ul>
+    <p class="todo__count" id="todo-count">남은 할 일 3개</p>
+    <p class="blind" id="todo-status" aria-live="polite"></p>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>

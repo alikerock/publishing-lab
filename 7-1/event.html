@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이지몰 - 따뜻한 겨울 준비 기획전</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="이지몰 겨울 기획전. 12월 31일까지 최대 50% 할인과 추가 쿠폰을 만나 보세요.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="header">
+    <div class="inner header__inner">
+      <button class="header__menu-btn" type="button" aria-expanded="false" aria-controls="gnb">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span class="blind">메뉴</span>
+      </button>
+      <p class="header__logo"><a href="index.html"><img src="images/logo.svg" alt="이지몰" width="66" height="32"></a></p>
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <button class="gnb__close" type="button">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg>
+          <span class="blind">메뉴 닫기</span>
+        </button>
+        <ul class="gnb__list">
+          <li><a class="gnb__link" href="index.html#new">신상품</a></li>
+          <li><a class="gnb__link" href="index.html#best">베스트</a></li>
+          <li><a class="gnb__link" href="index.html#outer">아우터</a></li>
+          <li><a class="gnb__link" href="index.html#knit">니트</a></li>
+          <li><a class="gnb__link gnb__link--point" href="event.html" aria-current="page">기획전</a></li>
+          <li class="gnb__item--util"><a class="gnb__link" href="#search">검색</a></li>
+          <li class="gnb__item--util"><a class="gnb__link" href="#login">로그인</a></li>
+        </ul>
+      </nav>
+      <ul class="header__util">
+        <li class="header__util-item--pc">
+          <a class="header__link" href="#search">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span class="blind">검색</span>
+          </a>
+        </li>
+        <li>
+          <a class="header__link" href="#cart">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h3l2.4 12h10.2L20 7H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+            <span class="header__label">장바구니</span>
+            <span class="header__badge">3<span class="blind">개</span></span>
+          </a>
+        </li>
+        <li class="header__util-item--pc"><a class="header__link" href="#login">로그인</a></li>
+      </ul>
+    </div>
+  </header>
+  <div class="dim"></div>
+  <main id="main">
+    <section class="promo" aria-labelledby="promo-title">
+      <div class="inner promo__inner">
+        <p class="promo__eyebrow">WINTER FESTA</p>
+        <h1 class="promo__title" id="promo-title">따뜻한 겨울 준비 기획전</h1>
+        <p class="promo__desc">12.01 – 12.31 · 최대 50% 할인 + 추가 쿠폰</p>
+      </div>
+    </section>
+    <section class="coupons" aria-labelledby="coupons-title">
+      <div class="inner">
+        <div class="coupons__head">
+          <h2 class="coupons__title" id="coupons-title">기획전 전용 쿠폰</h2>
+          <p class="coupons__desc">쿠폰은 ID당 1회 발급됩니다.</p>
+        </div>
+        <ul class="coupons__list">
+          <li class="coupon">
+            <div class="coupon__info">
+              <p class="coupon__value">10%</p>
+              <p class="coupon__name">겨울 기획전 전용 쿠폰</p>
+              <p class="coupon__condition">5만원 이상 구매 시 · 12월 31일까지</p>
+            </div>
+            <button class="btn btn--primary coupon__button" type="button">
+              <span class="coupon__label">쿠폰 받기</span>
+              <span class="blind">겨울 기획전 전용 쿠폰</span>
+            </button>
+          </li>
+          <li class="coupon">
+            <div class="coupon__info">
+              <p class="coupon__value">5,000원</p>
+              <p class="coupon__name">아우터 추가 할인 쿠폰</p>
+              <p class="coupon__condition">아우터 10만원 이상 · 12월 31일까지</p>
+            </div>
+            <button class="btn btn--primary coupon__button" type="button">
+              <span class="coupon__label">쿠폰 받기</span>
+              <span class="blind">아우터 추가 할인 쿠폰</span>
+            </button>
+          </li>
+          <li class="coupon coupon--received">
+            <div class="coupon__info">
+              <p class="coupon__value">무료배송</p>
+              <p class="coupon__name">기획전 무료배송 쿠폰</p>
+              <p class="coupon__condition">금액 제한 없음 · 12월 31일까지</p>
+            </div>
+            <button class="btn btn--primary coupon__button" type="button" aria-disabled="true">
+              <span class="coupon__label">받기 완료</span>
+              <span class="blind">기획전 무료배송 쿠폰</span>
+            </button>
+          </li>
+        </ul>
+        <output class="blind coupons__status"></output>
+      </div>
+    </section>
+    <section class="promo-products" aria-labelledby="promo-products-title">
+      <div class="inner">
+        <div class="promo-products__head">
+          <h2 class="promo-products__title" id="promo-products-title">기획 상품</h2>
+          <p class="promo-products__count">총 8개</p>
+        </div>
+        <ul class="card-list promo-products__list">
+          <li class="card card--sale">
+            <a class="card__link" href="#item-201">
+              <div class="card__media">
+                <img class="card__img" src="images/no-image.png" alt="" width="280" height="280">
+                <span class="card__badge" aria-hidden="true">30%</span>
+              </div>
+              <div class="card__info">
+                <p class="card__name">헤비 울 롱 코트</p>
+                <p class="card__price"><span class="card__rate">30%</span> <span class="blind">판매가</span> 181,300원</p>
+                <del class="card__origin"><span class="blind">정가</span> 259,000원</del>
+              </div>
+            </a>
+          </li>
+          <li class="card card--sale">
+            <a class="card__link" href="#item-202">
+              <div class="card__media">
+                <img class="card__img" src="images/no-image.png" alt="" width="280" height="280">
+                <span class="card__badge" aria-hidden="true">30%</span>
+              </div>
+              <div class="card__info">
+                <p class="card__name">푸퍼 숏 다운</p>
+                <p class="card__price"><span class="card__rate">30%</span> <span class="blind">판매가</span> 97,300원</p>
+                <del class="card__origin"><span class="blind">정가</span> 139,000원</del>
+              </div>
+            </a>
+          </li>
+          <li class="card card--new">
+            <a class="card__link" href="#item-203">
+              <div class="card__media">
+                <img class="card__img" src="images/no-image.png" alt="" width="280" height="280">
+                <span class="card__badge card__badge--new">NEW</span>
+              </div>
+              <div class="card__info">
+                <p class="card__name">램스울 라운드 니트</p>
+                <p class="card__price">69,000원</p>
+              </div>
+            </a>
+          </li>
+          <li class="card card--sale">
+            <a class="card__link" href="#item-204">
+              <div class="card__media">
+                <img class="card__img" src="images/no-image.png" alt="" width="280" height="280">
+                <span class="card__badge" aria-hidden="true">30%</span>
+              </div>
+              <div class="card__info">
+                <p class="card__name">캐시미어 머플러</p>
+                <p class="card__price"><span class="card__rate">30%</span> <span class="blind">판매가</span> 34,300원</p>
+                <del class="card__origin"><span class="blind">정가</span> 49,000원</del>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="#item-205">
+              <div class="card__media">
+                <img class="card__img" src="images/no-image.png" alt="" width="280" height="280">
+              </div>
+              <div class="card__info">
+                <p class="card__name">플리스 버킷햇</p>
+                <p class="card__price">25,000원</p>
+              </div>
+            </a>
+          </li>
+          <li class="card card--soldout">
+            <a class="card__link" href="#item-206">
+              <div class="card__media">
+                <img class="card__img" src="images/no-image.png" alt="" width="280" height="280">
+                <div class="card__soldout"><span class="card__soldout-label">품절</span></div>
+              </div>
+              <div class="card__info">
+                <p class="card__name">패딩 부츠</p>
+                <p class="card__price">89,000원</p>
+              </div>
+            </a>
+          </li>
+          <li class="card card--sale">
+            <a class="card__link" href="#item-207">
+              <div class="card__media">
+                <img class="card__img" src="images/no-image.png" alt="" width="280" height="280">
+                <span class="card__badge" aria-hidden="true">30%</span>
+              </div>
+              <div class="card__info">
+                <p class="card__name">기모 조거 팬츠</p>
+                <p class="card__price"><span class="card__rate">30%</span> <span class="blind">판매가</span> 31,500원</p>
+                <del class="card__origin"><span class="blind">정가</span> 45,000원</del>
+              </div>
+            </a>
+          </li>
+          <li class="card card--new">
+            <a class="card__link" href="#item-208">
+              <div class="card__media">
+                <img class="card__img" src="images/no-image.png" alt="" width="280" height="280">
+                <span class="card__badge card__badge--new">NEW</span>
+              </div>
+              <div class="card__info">
+                <p class="card__name">울 니트 장갑</p>
+                <p class="card__price">19,000원</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="notice" aria-labelledby="notice-title">
+      <div class="inner">
+        <div class="notice__box">
+          <h2 class="notice__title" id="notice-title">유의 사항</h2>
+          <ul class="notice__list">
+            <li>쿠폰은 ID당 1회만 발급되며, 다른 쿠폰과 중복 사용할 수 없습니다.</li>
+            <li>기획전 할인가는 재고 소진 시 조기 종료될 수 있습니다.</li>
+            <li>무료배송 쿠폰은 제주·도서산간 추가 배송비에는 적용되지 않습니다.</li>
+            <li>기획전 기간: 2026년 12월 1일 ~ 12월 31일</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="inner">
+      <p class="footer__logo"><strong>이지몰</strong></p>
+      <address class="footer__info">
+        <span>(주)이지몰 | 대표 홍길동 | 사업자등록번호 000-00-00000</span>
+        <span>서울특별시 중구 세종대로 00 | 고객센터 1588-0000</span>
+        <span>© 2026 EZMALL. All rights reserved.</span>
+      </address>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
